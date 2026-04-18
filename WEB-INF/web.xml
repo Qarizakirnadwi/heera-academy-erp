@@ -1,0 +1,103 @@
+<web-app xmlns="https://jakarta.ee/xml/ns/jakartaee"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="https://jakarta.ee/xml/ns/jakartaee 
+         https://jakarta.ee/xml/ns/jakartaee/web-app_6_0.xsd"
+         version="6.0">
+
+<!-- Admission -->
+<servlet>
+    <servlet-name>AdmissionServlet</servlet-name>
+    <servlet-class>AdmissionServlet</servlet-class>
+</servlet>
+
+<servlet-mapping>
+    <servlet-name>AdmissionServlet</servlet-name>
+    <url-pattern>/admission</url-pattern>
+</servlet-mapping>
+
+<!-- Submit -->
+<servlet>
+    <servlet-name>SubmitServlet</servlet-name>
+    <servlet-class>SubmitServlet</servlet-class>
+</servlet>
+
+<servlet-mapping>
+    <servlet-name>SubmitServlet</servlet-name>
+    <url-pattern>/SubmitServlet</url-pattern>
+</servlet-mapping>
+
+<!-- Admin Logout -->
+<servlet>
+    <servlet-name>LogoutServlet</servlet-name>
+    <servlet-class>LogoutServlet</servlet-class>
+</servlet>
+
+<servlet-mapping>
+    <servlet-name>LogoutServlet</servlet-name>
+    <url-pattern>/LogoutServlet</url-pattern>
+</servlet-mapping>
+
+<!-- Teacher Login -->
+<servlet>
+    <servlet-name>TeacherLoginServlet</servlet-name>
+    <servlet-class>com.heera.teacher.TeacherLoginServlet</servlet-class>
+</servlet>
+
+<servlet-mapping>
+    <servlet-name>TeacherLoginServlet</servlet-name>
+    <url-pattern>/TeacherLoginServlet</url-pattern>
+</servlet-mapping>
+
+<!-- Teacher Dashboard -->
+<servlet>
+    <servlet-name>TeacherDashboardServlet</servlet-name>
+    <servlet-class>com.heera.teacher.TeacherDashboardServlet</servlet-class>
+</servlet>
+
+<servlet-mapping>
+    <servlet-name>TeacherDashboardServlet</servlet-name>
+    <url-pattern>/teacher/dashboard</url-pattern>
+</servlet-mapping>
+
+<!-- Enter Marks -->
+<servlet>
+    <servlet-name>EnterMarks</servlet-name>
+    <servlet-class>com.heera.teacher.EnterMarksServlet</servlet-class>
+</servlet>
+
+<servlet-mapping>
+    <servlet-name>EnterMarks</servlet-name>
+    <url-pattern>/enterMarks</url-pattern>
+</servlet-mapping>
+
+<!-- Teacher Logout -->
+<servlet>
+    <servlet-name>TeacherLogoutServlet</servlet-name>
+    <servlet-class>com.heera.teacher.TeacherLogoutServlet</servlet-class>
+</servlet>
+
+<servlet-mapping>
+    <servlet-name>TeacherLogoutServlet</servlet-name>
+    <url-pattern>/teacherLogout</url-pattern>
+</servlet-mapping>
+
+<servlet>
+    <servlet-name>ReportCardPDFServlet</servlet-name>
+    <servlet-class>com.heera.ReportCardPDFServlet</servlet-class>
+</servlet>
+
+<servlet-mapping>
+    <servlet-name>ReportCardPDFServlet</servlet-name>
+    <url-pattern>/ReportCardPDFServlet</url-pattern>
+</servlet-mapping>
+
+<servlet>
+    <servlet-name>SaveMarksServlet</servlet-name>
+    <servlet-class>com.heera.teacher.SaveMarksServlet</servlet-class>
+</servlet>
+
+<servlet-mapping>
+    <servlet-name>SaveMarksServlet</servlet-name>
+    <url-pattern>/SaveMarksServlet</url-pattern>
+</servlet-mapping>
+</web-app>
